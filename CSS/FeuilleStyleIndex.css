@@ -251,6 +251,161 @@ Comprendre object fit */
   grid-area: 11 / 3 / 13 / 5; 
 } */
 
+/* ==========================================
+   TABLETTES
+========================================== */
+
+@media screen and (max-width: 800px) {
+
+    nav ul.menu {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .ressources {
+        width: 94%;
+        grid-template-columns: repeat(10, 1fr);
+    }
+
+    .intro-ressources {
+        grid-column: 1 / 11;
+    }
+
+    .categorie {
+        grid-column: 1 / 11;
+    }
+
+    .grille-ressources {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .carte-ressource {
+        grid-template-columns: 1fr;
+    }
+
+    .image-ressource {
+        aspect-ratio: 16 / 9;
+    }
+
+}
+
+
+/* ==========================================
+   TÉLÉPHONES
+========================================== */
+
+@media screen and (max-width: 550px) {
+
+    nav {
+        width: 96%;
+        border-radius: 20px;
+    }
+
+    nav ul.menu {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    nav ul.menu a {
+        padding: 12px 8px;
+        font-size: 0.85rem;
+    }
+
+    nav ul.menu li.accueil-menu a:hover {
+        border-radius: 20px 0 0 0;
+    }
+
+    .ressources {
+        width: 92%;
+        grid-template-columns: 1fr;
+        padding-top: 25px;
+    }
+
+    .intro-ressources {
+        grid-column: 1;
+        margin-bottom: 40px;
+    }
+
+    .categorie {
+        grid-column: 1;
+
+        grid-template-columns: 1fr;
+        margin-bottom: 45px;
+    }
+
+    .categorie h2,
+    .description-categorie,
+    .grille-ressources {
+        grid-column: 1;
+    }
+
+    .grille-ressources {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .carte-ressource {
+        grid-template-columns: 1fr;
+        gap: 14px;
+        padding: 15px;
+    }
+
+    .image-ressource {
+        aspect-ratio: 16 / 9;
+    }
+
+    .contenu-ressource {
+        grid-template-columns: 1fr;
+    }
+
+    footer {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* ==========================================
+   IMPRESSION
+========================================== */
+
+@media print {
+
+    body {
+        background-color: white;
+        color: black;
+    }
+
+    nav,
+    footer {
+        display: none;
+    }
+
+    .ressources {
+        display: grid;
+        width: 100%;
+        grid-template-columns: 1fr;
+    }
+
+    .categorie {
+        grid-column: 1;
+        break-inside: avoid;
+    }
+
+    .carte-ressource {
+        background-color: white;
+        color: black;
+        border: 1px solid #ccc;
+        break-inside: avoid;
+    }
+
+    .contenu-ressource h3,
+    .contenu-ressource p {
+        color: black;
+    }
+
+}
+
+
 /* ===========================
        CSS CATEGORIES 
  =============================*/
@@ -383,3 +538,157 @@ grid-row-gap: 0px;
 
 
 .categories{-webkit-animation:slide-in-left .5s cubic-bezier(.25,.46,.45,.94) both;animation:slide-in-left .5s cubic-bezier(.25,.46,.45,.94) both}
+
+/* ==========================================
+   TABLETTES
+========================================== */
+
+@media screen and (max-width: 800px) {
+
+    nav ul.menu {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .ressources {
+        width: 94%;
+        grid-template-columns: repeat(10, 1fr);
+    }
+
+    .intro-ressources {
+        grid-column: 1 / 11;
+    }
+
+    .categorie {
+        grid-column: 1 / 11;
+    }
+
+    .grille-ressources {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .carte-ressource {
+        grid-template-columns: 1fr;
+    }
+
+    .image-ressource {
+        aspect-ratio: 16 / 9;
+    }
+
+}
+
+
+/* ==========================================
+   TÉLÉPHONES
+========================================== */
+
+@media screen and (max-width: 550px) {
+
+    nav {
+        width: 96%;
+        border-radius: 20px;
+    }
+
+    nav ul.menu {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    nav ul.menu a {
+        padding: 12px 8px;
+        font-size: 0.85rem;
+    }
+
+    nav ul.menu li.accueil-menu a:hover {
+        border-radius: 20px 0 0 0;
+    }
+
+    .ressources {
+        width: 92%;
+        grid-template-columns: 1fr;
+        padding-top: 25px;
+    }
+
+    .intro-ressources {
+        grid-column: 1;
+        margin-bottom: 40px;
+    }
+
+    .categorie {
+        grid-column: 1;
+
+        grid-template-columns: 1fr;
+        margin-bottom: 45px;
+    }
+
+    .categorie h2,
+    .description-categorie,
+    .grille-ressources {
+        grid-column: 1;
+    }
+
+    .grille-ressources {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .carte-ressource {
+        grid-template-columns: 1fr;
+        gap: 14px;
+        padding: 15px;
+    }
+
+    .image-ressource {
+        aspect-ratio: 16 / 9;
+    }
+
+    .contenu-ressource {
+        grid-template-columns: 1fr;
+    }
+
+    footer {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* ==========================================
+   IMPRESSION
+========================================== */
+
+@media print {
+
+    body {
+        background-color: white;
+        color: black;
+    }
+
+    nav,
+    footer {
+        display: none;
+    }
+
+    .ressources {
+        display: grid;
+        width: 100%;
+        grid-template-columns: 1fr;
+    }
+
+    .categorie {
+        grid-column: 1;
+        break-inside: avoid;
+    }
+
+    .carte-ressource {
+        background-color: white;
+        color: black;
+        border: 1px solid #ccc;
+        break-inside: avoid;
+    }
+
+    .contenu-ressource h3,
+    .contenu-ressource p {
+        color: black;
+    }
+
+}
