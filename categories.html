@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+   <head>     
+
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,100..900;1,100..900&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Palanquin:wght@100;200;300;400;500;600;700&display=swap" rel="stylesheet">
+
+      <link href="./CSS/FeuilleStyleIndex.css" rel="stylesheet" media="screen">
+      <link href="./CSS/FeuilleStyleIndex.css" rel="stylesheet" media="print">
+
+      <title>SpeedyGonzales - Categories</title>
+   </head>
+
+
+  <body>
+   <!-- Barre de navigation du site -->
+  <nav>
+    <ul class="menu">
+      <li class="accueil-menu"><a href="index.html">Accueil</a></li>
+      <li><a href="index.html#presentation">Présentation</a></li>
+      <li class="deroulant"> <!-- à réutiliser pour (re)créer un menu déroulant (avec les "sous-balises" correspondantes)-->
+        <a href="#">Catégories ▼</a>
+        <ul class="sous"> <!-- La balise (avec la classe (c'est IMPORTANT)) pour créer la liste qui servira de sous-menu -->
+          <li><a href="#any">Speedruns Any%</a></li>
+          <li><a href="#cent">Speedruns 100%</a></li>
+          <li><a href="#glitchless">Speedruns Glitchless</a></li>
+        </ul>
+      </li>
+      <li class="deroulant">
+         <a href="ressources.html">Ressources ▼</a>
+         <ul class="sous">
+            <li><a href="ressources.html#outils">Outils</a></li>
+            <li><a href="ressources.html#splits">Splits</a></li>
+            <li><a href="ressources.html#sauvegardes">Sauvegardes</a></li>
+            <li><a href="ressources.html#patch">Patch</a></li>
+         </ul>
+      </li>
+      <li><a href="guides.html">Guides</a></li>
+
+      <li><a href="lexique.html">Lexique</a></li>
+ 
+    </ul>
+  </nav>
+
+
+
+<!-- Corps du site -->
+      <!-- Un div = une catégorie + sous paragraphes -->
+       <!-- Un grand div pour former la page ? -->
+   <div class="categories">
+      
+      <div class="titreany">
+         <p>Speedrun any%:</p>
+      </div>
+
+      <div class="imgany">
+         <img src="rouge.jpg" alt="..." style="width:100%;height:100%;">
+
+      </div>
+      <div class="any" id="any">
+         <p>Explication </p>
+      
+      </div>
+
+      <div class="titre100">
+         <p>Speedrun 100%:</p>
+      </div>
+      <div class="img100">
+         <img src="100Pourcent.png" alt="..." style="width:100%;height:100%;">
+
+      </div>
+      <div class="cent" id="cent">
+         <p>Explication </p>
+      </div>
+
+      <div class="titreglitch">
+         <p>Speedrun Glitchless:</p>
+      </div>
+      <div class="imgglitch">
+         <img src="mariostairs.gif" alt="..." style="width:100%;height:100%;">
+
+      </div>
+      <div class="glitch" id="glitchless">
+         <p>ça glitch ? </p>
+      </div>
+
+   </div>
+   
+    <footer>
+
+        <div class="liens-footer">
+            <a href="#">Mentions légales</a>
+            <a href="#">Confidentialité</a>
+        </div>
+
+        <small>
+            © 2026 SpeedyGonzales — Tous droits réservés.
+        </small>
+
+    </footer>
+   </body>
+</html> 

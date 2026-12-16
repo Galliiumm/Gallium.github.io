@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+   <head>     
+
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,100..900;1,100..900&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Palanquin:wght@100;200;300;400;500;600;700&display=swap" rel="stylesheet">
+
+      <link href="./CSS/FeuilleStyleIndex.css" rel="stylesheet" media="screen">
+      <link href="./CSS/FeuilleStyleIndex.css" rel="stylesheet" media="print"> <!-- Pas oublier de définir une feuille CSS pour impression -->
+      <title>SpeedyGonzales - Accueil</title>
+
+   </head>
+
+<!-- Barre de navigation du site -->
+  <body>
+  <nav>
+    <ul class="menu">
+      <li class="accueil-menu"><a href="#">Accueil</a></li>
+      <li><a href="#presentation">Présentation</a></li>
+      <li class="deroulant"> <!-- à réutiliser pour (re)créer un menu déroulant (avec les "sous-balises" correspondantes)-->
+        <a href="categories.html">Catégories ▼</a>
+        <ul class="sous"> <!-- La balise (avec la classe (c'est IMPORTANT)) pour créer la liste qui servira de sous-menu -->
+          <li><a href="categories.html#any">Speedruns Any%</a></li>
+          <li><a href="categories.html#cent">Speedruns 100%</a></li>
+          <li><a href="categories.html#glitchless">Speedruns Glitchless</a></li>
+        </ul>
+      </li>
+      <li class="deroulant">
+         <a href="ressources.html">Ressources ▼</a>
+         <ul class="sous">
+            <li><a href="ressources.html#outils">Outils</a></li>
+            <li><a href="ressources.html#splits">Splits</a></li>
+            <li><a href="ressources.html#sauvegardes">Sauvegardes</a></li>
+            <li><a href="ressources.html#patch">Patch</a></li>
+         </ul>
+      </li>
+      <li><a href="guides.html">Guides</a></li>
+      <li><a href="lexique.html">Lexique</a></li>
+    </ul>
+  </nav>
+
+
+
+<!-- Corps du site -->
+
+<div class="video_grille">
+    <div class="acc-titre">
+      <h1> SpeedyGonzales </h1> <!-- Les deux seront centrés, le sous titre en dessous du titre-->
+      <h2>La porte d'entrée du speedrun</h2>
+    </div>
+
+  <div class="video">
+    <video autoplay muted loop  src="banner.mp4.mp4" style="width:100%;height:100%;">
+    </video>
+  </div>
+</div>
+
+  <div class="grille">
+
+      <div class="img1"> <!--Je l'imagine un peu décalé sur le côté, de sorte à organiser la page sous forme de "boîtes" en cascade-->
+        
+        <img src="game.jpg" alt="une manette de console PlayStation®" style="width:100%;height:100%;">
+      </div>
+
+    
+
+      <div class="img2">
+        
+        <img src="game.jpg" alt="une manette de console PlayStation®" style="width:100%;height:100%;">
+      </div>
+
+      <div class="img3">
+        
+        <img src="game.jpg" alt="une manette de console PlayStation®" style="width:100%;height:100%;">
+      </div>
+
+    
+
+      <div class="presentation" id="presentation"> <!-- Mettre un "#Présentation" dans le href de Présentation UNIQUEMENT sur la page d'accueil (sinon, "./index.hmtl#Présentation" ?)-->
+      
+        <p> texte presentation La petite ville de Verrières peut passer pour l’une des plus jolies de la Franche-Comté. Ses maisons blanches avec leurs toits pointus de tuiles rouges, s’étendent sur la pente d’une colline, dont des touffes de vigoureux châtaigniers marquent les moindres sinuosités. Le Doubs coule à quelques centaines de pieds au-dessous de ses fortifications, bâties jadis par les Espagnols, et maintenant ruinées.
+
+        Verrières est abritée du côté du nord par une haute montagne, c’est une des branches du Jura. Les cimes brisées du Verra se couvrent de neige dès les premiers froids d’octobre. Un torrent, qui se précipite de la montagne, traverse Verrières avant de se jeter dans le Doubs, et donne le mouvement à un grand nombre de scies à bois ; c’est une industrie fort simple et qui procure un certain bien-être à la majeure partie des habitants plus paysans que bourgeois. Ce ne sont pas cependant les scies à bois qui ont enrichi cette petite ville. C’est à la fabrique des toiles peintes, dites de Mulhouse, que l’on doit l’aisance générale qui, depuis la chute de Napoléon, a fait rebâtir les façades de presque toutes les maisons de Verrières.
+        </p>
+      </div>
+      
+      <div class="presentation-box1">
+        <p>Blablabla, c'est une frise chronologique sur les origines et le développement du speedrun, blablabla</p> 
+        <!-- Idée : Faire une présentation sous forme d'une grande frise chronologique (sur le même style que les "boîtes" en cascade)-->
+      </div>
+      
+      
+      
+      <div class="presentation-box3">
+        <p>Blablabla du texte</p>
+      </div>
+      
+  </div>
+
+   
+    <footer>
+
+        <div class="liens-footer">
+            <a href="#">Mentions légales</a>
+            <a href="#">Confidentialité</a>
+        </div>
+
+        <small>
+            © 2026 SpeedyGonzales — Tous droits réservés.
+        </small>
+
+    </footer>
+    
+  </body>
+</html> 
+ 
